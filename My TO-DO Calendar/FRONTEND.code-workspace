@@ -1,0 +1,22 @@
+{
+  "folders": [
+	{
+		"path": "../../FRONTEND"
+	},
+	{
+		"path": "../Javavscript_assignment"
+	},
+	{
+		"path": "../../Team_1/My Project 3"
+	},
+	{
+		"path": "."
+	},
+	{
+		"path": "../to-do_calendar ass"
+	}
+],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "My TO-DO Calendar"
+  }
+}
